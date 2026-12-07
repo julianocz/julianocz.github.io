@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.julianocz.radarfilmes",
+      "sha256_cert_fingerprints": [
+        "05:F3:26:F8:F8:9D:B9:BE:07:76:E1:02:B7:3E:B6:7E:C5:0C:12:12:55:6B:1D:AA:41:0F:A8:54:AD:58:13:8F"
+      ]
+    }
+  }
+]
